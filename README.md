@@ -1,6 +1,6 @@
-# Counted: a million sales lines, every total traceable
+# Counted: a million sales lines, with figures you can trace to their rows
 
-A React dashboard over **1,067,371 real invoice lines** of a UK gift wholesaler. Press any number and a panel shows what is counted, what is left out and how much that is worth, and the biggest lines behind it with their sheet and row in the original workbook. One more press opens those exact lines in the table.
+A React dashboard over **1,067,371 real invoice lines** of a UK gift wholesaler. Press any underlined number and a panel shows what is counted, what is left out and how much that is worth, and the biggest lines behind it with their sheet and row in the original workbook. One more press opens those exact lines in the table.
 
 It is a personal project with public data, not client work. There is no server and no login: the page loads 2.4 MB of packed columns (`core.bin`, plus 1.7 MB of compressed descriptions behind it) and a Web Worker does all filtering, sorting, counting and CSV export in the browser.
 
