@@ -1,0 +1,35 @@
+{
+  "name": "counted-sales",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "import": "node scripts/import.ts",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "6.0.0",
+    "axe-core": "4.14.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.1",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "fflate": "^0.8.2",
+    "playwright-core": "1.66.1",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  }
+}

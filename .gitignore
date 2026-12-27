@@ -1,0 +1,7 @@
+node_modules
+dist
+*.xlsx
+*.zip
+.cache
+check/cache
+__pycache__
